@@ -40,4 +40,4 @@ A full-featured demo gift shop built with PHP and MySQL — product catalog with
 
 ## Developer
 
-Carl Justine Dagohoy (ZiiJhayy)
+Carl Justine Dagohoy (CJVFX)
